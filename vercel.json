@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/p",
+      "destination": "/api/proxy"
+    },
+    {
+      "source": "/p/(.*)",
+      "destination": "/api/proxy"
+    },
+    {
+      "source": "/",
+      "destination": "/index.html"
+    }
+  ]
+}
