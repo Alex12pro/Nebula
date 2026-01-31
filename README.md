@@ -3,4 +3,11 @@ a proxy for school
 
 
 
-///# HOW TO DEPLOY\\\
+/// HOW TO DEPLOY \\\
+
+
+fork this project
+
+import to vercel
+
+deploy
